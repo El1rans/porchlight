@@ -9,7 +9,8 @@ apps, Running apps, Services, startup impact and logon tasks) shipped in 0.2.0 a
 
 ## Easier for the person using the PC
 
-- **Other languages** - translate the interface, starting with Hebrew.
+- **Other languages** - translate the interface, starting with Hebrew. Draft spec:
+  `docs/specs/41-localisation-hebrew.md`.
 
 ## Follow-ups from 0.3.0
 
